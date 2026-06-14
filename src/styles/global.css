@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap');
+
+:root {
+  /* Phase 0 & 1: Sunset / Twilight */
+  --sky-sunset-top: #ff7e5f;
+  --sky-sunset-bottom: #feb47b;
+  
+  /* Phase 2: Night Sky (Anime Aesthetic) */
+  --sky-night-top: #0f2027;
+  --sky-night-mid: #203a43;
+  --sky-night-bottom: #2c5364;
+
+  /* Phase 3: Ending */
+  --sky-ending-top: #000428;
+  --sky-ending-bottom: #004e92;
+
+  /* UI Elements */
+  --text-primary: rgba(255, 255, 255, 0.9);
+  --glass-bg: rgba(255, 255, 255, 0.1);
+  --glass-border: rgba(255, 255, 255, 0.2);
+  
+  /* Typography */
+  --font-serif: 'Playfair Display', serif;
+  --font-sans: 'Inter', system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--text-primary);
+  background: linear-gradient(to bottom, var(--sky-sunset-top), var(--sky-sunset-bottom));
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  transition: background 3s ease;
+}
+
+body.phase-2 {
+  background: linear-gradient(to bottom, var(--sky-night-top), var(--sky-night-mid), var(--sky-night-bottom));
+}
+
+body.phase-3 {
+  background: linear-gradient(to bottom, var(--sky-ending-top), var(--sky-ending-bottom));
+}
+
+button {
+  font-family: var(--font-sans);
+}
+
+textarea {
+  font-family: var(--font-serif);
+}
